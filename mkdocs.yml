@@ -1,0 +1,6 @@
+site_name: U2_practica4 
+theme:
+  name: material
+nav:
+ - Inici: index.md
+ - Practica: UD02_practica4_xavi/UD02_practica4_xavi.md
